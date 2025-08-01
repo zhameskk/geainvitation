@@ -1,0 +1,45 @@
+{
+  "name": "gea-invitation-h5",
+  "version": "1.0.0",
+  "description": "GEA基站一周年庆祝仪式 - H5邀请函",
+  "main": "index.html",
+  "scripts": {
+    "start": "python3 -m http.server 8000",
+    "dev": "python3 -m http.server 8000",
+    "serve": "npx serve .",
+    "build": "echo 'No build process needed for static HTML'",
+    "deploy:vercel": "npx vercel --prod",
+    "deploy:netlify": "npx netlify deploy --prod --dir .",
+    "optimize:css": "npx clean-css-cli styles.css -o styles.min.css",
+    "optimize:js": "npx terser script.js -o script.min.js",
+    "optimize:html": "npx html-minifier index.html -o index.min.html --remove-comments --collapse-whitespace",
+    "optimize:all": "npm run optimize:css && npm run optimize:js && npm run optimize:html",
+    "test": "echo 'No tests specified'"
+  },
+  "keywords": [
+    "invitation",
+    "h5",
+    "web",
+    "mobile",
+    "responsive",
+    "gea"
+  ],
+  "author": "GEA Team",
+  "license": "MIT",
+  "devDependencies": {
+    "clean-css-cli": "^5.6.2",
+    "html-minifier": "^4.0.0",
+    "terser": "^5.19.4"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/your-username/gea-invitation-h5.git"
+  },
+  "bugs": {
+    "url": "https://github.com/your-username/gea-invitation-h5/issues"
+  },
+  "homepage": "https://github.com/your-username/gea-invitation-h5#readme",
+  "engines": {
+    "node": ">=14.0.0"
+  }
+}
